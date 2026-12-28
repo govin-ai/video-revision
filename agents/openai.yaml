@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频改稿"
+  short_description: "把视频成片反馈变成可执行的局部改稿指令和前后对照验收步骤"
+  default_prompt: "用 $video-revision 把这条视频的改稿意见整理成可以直接执行的指令，并列出对比验收点。"
